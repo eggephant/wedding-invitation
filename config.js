@@ -1,6 +1,6 @@
 // Заполните после создания проекта Supabase. Только anon/public key!
 // Никогда не вставляйте сюда service_role или secret key.
 window.WEDDING_CONFIG = {
-  supabaseUrl: "YOUR_SUPABASE_PROJECT_URL",
-  supabaseAnonKey: "YOUR_SUPABASE_ANON_PUBLIC_KEY"
+  supabaseUrl: "https://jrkseyiqdenjswwtfsvd.supabase.co",
+  supabaseAnonKey: "sb_publishable_BxPcsPSw1G8JPELp-TdR4Q_TXnNLJiq"
 };
